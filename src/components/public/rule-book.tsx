@@ -136,7 +136,7 @@ export function RuleBookPage() {
             <div className="sticker bg-sun-300 p-7 text-center dark:bg-sun-700">
               <Badge variant="outline" className="border-2 border-ink bg-white/70 text-ink">প্রস্তুত?</Badge>
               <h3 className="mt-3 text-2xl font-extrabold text-ink dark:text-white">এখনই আপনার লোগো জমা দিন</h3>
-              <p className="mt-2 text-sm font-semibold text-ink/80 dark:text-white/90">নিয়ম মেনে ডিজাইন করুন, শেষ সময় ৩০ নভেম্বর ২০২৬।</p>
+              <p className="mt-2 text-sm font-semibold text-ink/80 dark:text-white/90">নিয়ম মেনে ডিজাইন করুন, শেষ সময় ৭ ডিসেম্বর ২০২৬।</p>
               <Button asChild className="mt-5" variant="default"><Link href="/submit">{t("hero.cta")} <ArrowRight className="h-4 w-4" /></Link></Button>
             </div>
           </div>

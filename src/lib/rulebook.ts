@@ -129,7 +129,7 @@ export const RULE_SECTIONS: RuleSection[] = [
   },
   {
     num: "৮", title: "জমাদানের শেষ তারিখ", sub: "Submission Deadline",
-    blocks: [{ type: "note", text: "৩০ নভেম্বর ২০২৬। নির্ধারিত সময়সীমার পর কোনো লোগো ডিজাইন গ্রহণ করা হবে না।" }],
+    blocks: [{ type: "note", text: "৭ ডিসেম্বর ২০২৬। নির্ধারিত সময়সীমার পর কোনো লোগো ডিজাইন গ্রহণ করা হবে না।" }],
   },
   {
     num: "৯", title: "মূল্যায়ন প্রক্রিয়া", sub: "Evaluation Criteria",
@@ -188,5 +188,5 @@ export const RULE_HIGHLIGHTS = [
   { icon: "pen", bn: "বাধ্যতামূলক লেখা", en: "Required text", detail: "«রাজশাহী সরকারি পলিটেকনিক ইনস্টিটিউট, রাজশাহী» ও «১৯৬৩» থাকতে হবে।" },
   { icon: "palette", bn: "নীল-সবুজ + মনোক্রোম", en: "Colour + monochrome", detail: "নীল/সবুজ প্রাধান্য, সাথে কালো-সাদা সংস্করণও তৈরি করতে হবে।" },
   { icon: "file", bn: "JPG আবশ্যক", en: "JPG required", detail: "প্রিভিউ JPG আবশ্যক; AI সোর্স অনলাইন ফর্মে ঐচ্ছিক (চূড়ান্ত পর্যায়ে চাওয়া হতে পারে)।" },
-  { icon: "calendar", bn: "শেষ সময়", en: "Deadline", detail: "৩০ নভেম্বর ২০২৬ — তারপরে কোনো লোগো গ্রহণ করা হবে না।" },
+  { icon: "calendar", bn: "শেষ সময়", en: "Deadline", detail: "৭ ডিসেম্বর ২০২৬ — তারপরে কোনো লোগো গ্রহণ করা হবে না।" },
 ] as const;

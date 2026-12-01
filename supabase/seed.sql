@@ -31,7 +31,7 @@ delete from public.departments where id not in (
 );
 
 insert into public.settings (key, value) values ('contest_settings', '{
-  "deadline": "2026-11-30T23:59:00+06:00",
+  "deadline": "2026-12-07T23:59:00+06:00",
   "max_submissions_per_person": 3,
   "gallery_visible": true,
   "results_published": false,
@@ -45,7 +45,7 @@ insert into public.settings (key, value) values ('contest_settings', '{
     "বাধ্যতামূলক লেখা: «রাজশাহী সরকারি পলিটেকনিক ইনস্টিটিউট, রাজশাহী» ও «১৯৬৩»।",
     "নীল ও সবুজ প্রাধান্য; একটি কালার ও একটি কালো-সাদা/মনোক্রোম সংস্করণ তৈরি করতে হবে।",
     "অনলাইন ফর্মে JPG প্রিভিউ আবশ্যক; AI সোর্স ঐচ্ছিক (চূড়ান্ত পর্যায়ে চাওয়া হতে পারে)।",
-    "৩০ নভেম্বর ২০২৬-এর পর কোনো লোগো গ্রহণ করা হবে না।",
+    "৭ ডিসেম্বর ২০২৬-এর পর কোনো লোগো গ্রহণ করা হবে না।",
     "প্রতিযোগিতাসংক্রান্ত যেকোনো বিষয়ে বিচারকমণ্ডলী ও কর্তৃপক্ষের সিদ্ধান্ত চূড়ান্ত।"
   ],
   "rules_en": [
@@ -54,7 +54,7 @@ insert into public.settings (key, value) values ('contest_settings', '{
     "Mandatory text: institute name and the year 1963.",
     "Blue and green preferred; provide both a colour version and a black-and-white/monochrome version.",
     "JPG preview required online; AI source optional (may be requested at the final stage).",
-    "No entries accepted after 30 November 2026.",
+    "No entries accepted after 7 December 2026.",
     "The decision of the judges and the authority is final."
   ],
   "theme_bn": "আধুনিক, অর্থবহ ও স্বতন্ত্র লোগো — Electrical, Electronics, Computer, Civil, Mechanical, Power, Electro-Medical ও Mechatronics Technology-এর সম্মিলিত প্রকৌশল পরিচয়, শিক্ষা ও দক্ষতা, গবেষণা ও উদ্ভাবন, এবং প্রতিষ্ঠানের ঐতিহ্য ও সবুজ ক্যাম্পাসের ভাবনা।",
